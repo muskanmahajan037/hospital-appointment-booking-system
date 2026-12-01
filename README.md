@@ -31,3 +31,14 @@ appointments with doctors.
 - Book appointments
 - Cancel appointments
 - View appointment history
+
+- ## Doctor Search Feature
+
+Patients can search doctors based on
+their specialization.
+
+Available Specializations:
+- Cardiologist
+- Neurologist
+- Dermatologist
+- Orthopedic
